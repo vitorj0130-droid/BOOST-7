@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BOOST 7 | Agência Digital</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#09070f;color:white;font-family:Arial,sans-serif}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292033}
+.logo{font-size:27px;font-weight:900;color:#b65cff}
+.logo span{color:white}
+nav a{color:white;text-decoration:none;margin-left:18px;font-size:13px}
+.hero{text-align:center;padding:100px 20px 90px;background:radial-gradient(ellipse at center,#32104e 0%,#09070f 70%)}
+.hero h1{font-size:clamp(42px,9vw,75px);font-weight:900}
+.hero h1 span{color:#bd61ff}
+.hero p{color:#c6baca;margin:20px auto;max-width:500px;line-height:1.7}
+.btn{display:inline-block;background:#a83cff;color:white;padding:15px 25px;border-radius:9px;text-decoration:none;font-weight:bold;border:0;cursor:pointer;margin-top:18px}
+section{padding:65px 7%}
+.heading{text-align:center;font-size:30px;margin-bottom:35px}
+.heading span{color:#b65cff}
+.services,.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#15101d;border:1px solid #34213f;border-radius:15px;padding:27px}
+.card h3{color:#c477ff;margin-bottom:14px}
+.card p{color:#c3b9ca;line-height:1.6;font-size:14px}
+.plan{border:1px solid #7433a0}
+.plan ul{list-style:none;color:#c9bfce;line-height:2.2;margin-top:15px;font-size:14px}
+.featured{background:#241135;border:1px solid #bd61ff}
+form{max-width:500px;margin:auto;display:grid;gap:13px}
+input,select,textarea{background:#17111f;color:white;border:1px solid #493253;padding:15px;border-radius:8px;width:100%;font-size:15px}
+textarea{min-height:110px}
+.faq{max-width:700px;margin:auto}
+details{background:#15101d;padding:19px;margin:12px 0;border-radius:9px;border:1px solid #30223b}
+summary{cursor:pointer;font-weight:bold;color:#d08aff}
+details p{color:#c7bdcc;margin-top:12px;line-height:1.6}
+footer{text-align:center;padding:30px;color:#998da2;border-top:1px solid #292033;font-size:13px}
+@media(max-width:600px){nav a{margin-left:8px;font-size:11px}.hero{padding-top:75px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">BOOST <span>7</span></div>
+<nav>
+<a href="#servicos">Serviços</a>
+<a href="#planos">Planos</a>
+<a href="#contato">Contato</a>
+</nav>
+</header>
+
+<main>
+<div class="hero">
+<h1>SEU CRESCIMENTO<br><span>COMEÇA AQUI.</span></h1>
+<p>Estratégia, criatividade e soluções digitais para fortalecer sua presença nas redes sociais.</p>
+<a class="btn" href="#servicos">CONHEÇA NOSSOS SERVIÇOS</a>
+</div>
+
+<section id="servicos">
+<h2 class="heading">NOSSOS <span>SERVIÇOS</span></h2>
+<div class="services">
+<div class="card">
+<h3>Instagram</h3>
+<p>Estratégia de conteúdo, identidade visual e gestão de presença digital.</p>
+</div>
+<div class="card">
+<h3>TikTok</h3>
+<p>Planejamento de vídeos, criatividade e estratégias para alcançar novos públicos.</p>
+</div>
+<div class="card">
+<h3>Marketing Digital</h3>
+<p>Organização, planejamento e desenvolvimento da sua marca na internet.</p>
+</div>
+</div>
+</section>
+
+<section id="planos">
+<h2 class="heading">NOSSOS <span>PLANOS</span></h2>
+<div class="plans">
+<div class="card plan">
+<h3>BÁSICO</h3>
+<p>Para começar sua presença digital.</p>
+<ul>
+<li>✓ Planejamento inicial</li>
+<li>✓ Orientação de conteúdo</li>
+<li>✓ Estratégia digital</li>
+</ul>
+<a href="#contato" class="btn">Tenho interesse</a>
+</div>
+<div class="card plan featured">
+<h3>PROFISSIONAL</h3>
+<p>Para desenvolver sua marca.</p>
+<ul>
+<li>✓ Estratégia personalizada</li>
+<li>✓ Planejamento de conteúdo</li>
+<li>✓ Identidade visual</li>
+</ul>
+<a href="#contato" class="btn">Tenho interesse</a>
+</div>
+<div class="card plan">
+<h3>PREMIUM</h3>
+<p>Para uma estratégia mais completa.</p>
+<ul>
+<li>✓ Planejamento avançado</li>
+<li>✓ Gestão de presença digital</li>
+<li>✓ Acompanhamento estratégico</li>
+</ul>
+<a href="#contato" class="btn">Tenho interesse</a>
+</div>
+</div>
+</section>
+
+<section id="contato">
+<h2 class="heading">FALE COM A <span>BOOST 7</span></h2>
+<form id="pedido">
+<input id="nome" placeholder="Seu nome" required>
+<input id="email" type="email" placeholder="Seu e-mail" required>
+<select id="plano" required>
+<option value="">Escolha um plano</option>
+<option>Básico</option>
+<option>Profissional</option>
+<option>Premium</option>
+</select>
+<textarea id="mensagem" placeholder="Conte o que você procura..."></textarea>
+<button class="btn" type="submit">SOLICITAR ORÇAMENTO</button>
+</form>
+<p id="resultado" style="text-align:center;margin-top:18px;color:#d08aff"></p>
+</section>
+
+<section>
+<h2 class="heading">PERGUNTAS <span>FREQUENTES</span></h2>
+<div class="faq">
+<details>
+<summary>O que é a BOOST 7?</summary>
+<p>Uma agência digital focada em soluções e estratégias para redes sociais.</p>
+</details>
+<details>
+<summary>Como funcionam os planos?</summary>
+<p>Os serviços e condições são definidos conforme a necessidade de cada cliente.</p>
+</details>
+<details>
+<summary>Como solicitar um orçamento?</summary>
+<p>Preencha o formulário de contato para preparar sua solicitação.</p>
+</details>
+</div>
+</section>
+</main>
+
+<footer>
+<strong>BOOST 7</strong><br><br>
+Sua presença digital começa aqui.<br>
+© 2026 BOOST 7. Todos os direitos reservados.
+</footer>
+
+<script>
+document.getElementById("pedido").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("resultado").textContent=
+"Solicitação preenchida! O envio precisa de um canal de atendimento configurado.";
+});
+</script>
+</body>
+</html>
